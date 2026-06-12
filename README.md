@@ -14,7 +14,7 @@ This tool consolidates institution cash net flows alongside derivatives index an
 - **Ratios & Analysis**: Computes Index Futures Net Long positions, Long-Short ratios, and Call-Put Net Long metrics per participant type.
 - **Append Logging**: Saves and updates daily cash flows and derivatives data into persistent historical `.csv` files automatically, allowing you to build your own historical dataset over time.
 - **History View**: Brief terminal review of the last 10 sessions' cash flows directly from your logs.
-- Uses `curl-cffi` to mimic standard browser signatures and bypass NSE website WAF security.
+- Uses `curl-cffi` to mimic standard browser headers.
 
 ## Requirements
 
@@ -67,6 +67,11 @@ python monitor.py --date 05-06-2026
 - `--output-derivatives`: CSV file path to save/append Derivatives OI logs (default: `fii_dii_derivatives.csv`).
 - `--history`: Display net cash flow logs from the historical CSV file.
 
+## Disclaimer
+
+This project is for educational and research purposes only. The developers are not responsible for any trading decisions or actions taken based on the data retrieved by this tool. Always verify financial data from official platforms.
+
 ## License
 
 This project is licensed under the MIT License.
+
